@@ -1,0 +1,6 @@
+npm init -y criar o package 
+npm i express criar o servidor
+npm i dotenv
+npm i nodemon
+.gitignore
+.env 
